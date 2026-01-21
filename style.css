@@ -1,0 +1,115 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    min-height: 100vh;
+    background-color: lightgray;
+}
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    width: 100%;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.76);
+}
+
+header h1 {
+    padding-top: 50px;
+    font-size: 50px;
+    text-transform: uppercase;
+    /* para transformar todas as letras em maiuscula */
+    font-style: italic;
+}
+
+header p {
+    padding-bottom: 50px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(199, 199, 128);
+    text-decoration: underline;
+}
+
+section {
+    font-size: 2.3vh;
+    height: 100vh;
+    width: 100%;
+    padding-top: 25px;
+    text-align: justify;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+}
+
+.texto-branco {
+    width: 80%;
+    margin: auto;
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.793);
+}
+
+.texto-imagem {
+    background-color: rgba(211, 211, 211, 0.384);
+    width: 53%;
+    border-radius: 20px;
+    padding: 15px;
+    margin-left: 25px;
+    color: white;
+    display: inline-block;
+    /* comando para deixar a div fixa e ir aumentando de acordo com o tamanho/ajuste da tela */
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.793);
+}
+
+.referencia {
+    text-align: center;
+    padding: 10px;
+    font-size: 18px;
+}
+
+#img1 {
+    background-color: black;
+    background-image: url(imagens/criacao.png);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#img2 {
+    background-color: black;
+    background-image: url(imagens/caminho.png);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#img2 .texto-imagem {
+    color: black;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    line-height: 35px;
+    width: 100%;
+    box-shadow: 0px 0px 10px black;
+}
+
+footer #ultimo-txt {
+    font-style: italic;
+    font-size: 14px;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.76);
+}
