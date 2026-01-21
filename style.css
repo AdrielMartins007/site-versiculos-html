@@ -54,7 +54,6 @@ section {
     background-color: white;
     border-radius: 20px;
     padding: 20px;
-    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.793);
 }
 
 .texto-imagem {
@@ -66,7 +65,6 @@ section {
     color: white;
     display: inline-block;
     /* comando para deixar a div fixa e ir aumentando de acordo com o tamanho/ajuste da tela */
-    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.793);
 }
 
 .referencia {
@@ -77,24 +75,22 @@ section {
 
 #img1 {
     background-color: black;
-    background-image: url(imagens/criacao.png);
+    background-image: url(imagens/buraco-negro.jfif);
     background-position: center center;
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    box-shadow: 0px 0px 15px black;
 }
 
 #img2 {
     background-color: black;
-    background-image: url(imagens/caminho.png);
+    background-image: url(imagens/arvore.jfif);
     background-position: center center;
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
-}
-
-#img2 .texto-imagem {
-    color: black;
+    box-shadow: 0px 0px 15px black;
 }
 
 footer {
