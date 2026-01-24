@@ -27,12 +27,17 @@ header p {
     padding-bottom: 50px;
 }
 
+#link-topo a:hover {
+    color: rgb(199, 199, 128);
+    text-decoration: underline;
+}
+
 a {
     color: white;
     text-decoration: none;
 }
 
-a:hover {
+footer a:hover {
     color: rgb(199, 199, 128);
     text-decoration: underline;
 }
