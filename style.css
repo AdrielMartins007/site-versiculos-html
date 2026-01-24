@@ -125,3 +125,7 @@ footer #ultimo-txt {
     box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.358);
     font-family: 'inter', sans-serif;
 }
+
+.links-internos a:active{
+    background-color: rgba(155, 152, 152, 0.644);
+}
