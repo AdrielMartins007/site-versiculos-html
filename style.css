@@ -20,8 +20,7 @@ header h1 {
     padding-top: 50px;
     font-size: 50px;
     text-transform: uppercase;
-    /* para transformar todas as letras em maiuscula */
-    font-style: italic;
+    font-family: 'Montserrat', sans-serif;
 }
 
 header p {
@@ -75,7 +74,7 @@ section {
 
 #img1 {
     background-color: black;
-    background-image: url(imagens/buraco-negro.jfif);
+    background-image: url(imagens/criacao.png);
     background-position: center center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -85,7 +84,7 @@ section {
 
 #img2 {
     background-color: black;
-    background-image: url(imagens/arvore.jfif);
+    background-image: url(imagens/caminho.png);
     background-position: center center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -108,4 +107,21 @@ footer #ultimo-txt {
     font-style: italic;
     font-size: 14px;
     box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.76);
+}
+
+.links-internos {
+    text-decoration: none;
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.links-internos a {
+    color: black;
+    background-color: white;
+    padding: 1.6%;
+    border-radius: 10px;
+    text-decoration: none;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.358);
+    font-family: 'inter', sans-serif;
 }
